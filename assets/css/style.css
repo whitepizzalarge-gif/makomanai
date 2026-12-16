@@ -905,3 +905,6 @@ main p,main li,main dd,main summary,main blockquote{text-wrap:pretty}
   .matcard:not(.matcard--wide) .matcard__txt{padding:0 clamp(18px,2vw,28px)}
   .matcard:not(.matcard--wide) .matprice{margin-top:0;padding:12px clamp(18px,2vw,28px) clamp(18px,2vw,28px)}
 }
+
+/* GROWTH：スマホの縦並びは 0歳6ヶ月を一番上に（2026-12-17） */
+@media (max-width:760px){.score__notes{flex-direction:column}}

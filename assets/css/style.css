@@ -908,3 +908,12 @@ main p,main li,main dd,main summary,main blockquote{text-wrap:pretty}
 
 /* GROWTH：スマホの縦並びは 0歳6ヶ月を一番上に（2026-12-17） */
 @media (max-width:760px){.score__notes{flex-direction:column}}
+
+/* 2026-12-28 教材写真：周りに余白を足して、写真は真ん中に小さく（端は切らない） */
+.matcard__pic--photo{background:var(--mb,#f1e0d3)}
+.matcard__pic--photo img{width:76%;height:auto;object-fit:contain;-webkit-mask:linear-gradient(90deg,transparent,#000 7%,#000 93%,transparent),linear-gradient(transparent,#000 8%,#000 92%,transparent);-webkit-mask-composite:source-in;mask:linear-gradient(90deg,transparent,#000 7%,#000 93%,transparent),linear-gradient(transparent,#000 8%,#000 92%,transparent);mask-composite:intersect}
+/* 2026-12-28 お月謝・回数の数字をひと回り小さく */
+.stats strong{font-size:22px}
+/* 2026-12-28 体験レッスン申し込みフォームへのボタン */
+.formbtn{display:inline-flex;align-items:center;justify-content:center;gap:12px;margin-top:clamp(22px,2.6vw,34px);padding:16px 34px;border-radius:999px;background:var(--rose);color:#fff;font-size:clamp(15px,1.2vw,18px);font-weight:900;letter-spacing:.06em;line-height:1.5;transition:transform .4s var(--ease)}
+.formbtn:hover{transform:translateY(-3px)}

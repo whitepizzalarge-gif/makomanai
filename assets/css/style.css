@@ -917,3 +917,12 @@ main p,main li,main dd,main summary,main blockquote{text-wrap:pretty}
 /* 2026-12-28 体験レッスン申し込みフォームへのボタン */
 .formbtn{display:inline-flex;align-items:center;justify-content:center;gap:12px;margin-top:clamp(22px,2.6vw,34px);padding:16px 34px;border-radius:999px;background:var(--rose);color:#fff;font-size:clamp(15px,1.2vw,18px);font-weight:900;letter-spacing:.06em;line-height:1.5;transition:transform .4s var(--ease)}
 .formbtn:hover{transform:translateY(-3px)}
+
+/* 2026-12-28 スマホ：回る文字の輪の外枠が画面の右にはみ出して横に動くのを止める（見えない角だけを切る） */
+.teacher{overflow-x:clip}
+/* 2026-12-28 スマホ：メールアドレスを途中で折り返さない */
+.contact__alt a{white-space:nowrap}
+@media (max-width:360px){.contact__alt{font-size:14px}.contact__alt span{margin-right:8px}}
+/* 2026-12-28 幅の狭いスマホ：長い語のまとまりは区切り（wbr）で折り返して、右にはみ出させない */
+.feesec li .nw wbr,.access .nw wbr{display:none}
+@media (max-width:359px){.feesec li .nw,.access .nw{white-space:normal}.feesec li .nw wbr,.access .nw wbr{display:inline}}

@@ -913,7 +913,18 @@ main p,main li,main dd,main summary,main blockquote{text-wrap:pretty}
 .matcard__pic--photo{background:var(--mb,#f1e0d3)}
 .matcard__pic--photo img{width:76%;height:auto;object-fit:contain;-webkit-mask:linear-gradient(90deg,transparent,#000 7%,#000 93%,transparent),linear-gradient(transparent,#000 8%,#000 92%,transparent);-webkit-mask-composite:source-in;mask:linear-gradient(90deg,transparent,#000 7%,#000 93%,transparent),linear-gradient(transparent,#000 8%,#000 92%,transparent);mask-composite:intersect}
 /* 2026-12-28 お月謝・回数の数字をひと回り小さく */
-.stats strong{font-size:22px}
+.stats strong{font-size:19px}
+/* 2026-12-29 料金欄の金額をさらに少し小さく（円（税込）は読める大きさのまま） */
+.stats strong i{font-size:11px}
+.yen{font-size:18px}
+.yen i{font-size:12px}
+.trialfee strong{font-size:25px}
+.trialfee strong i{font-size:14px}
+.matprice b{font-size:17px}
+.matprice b i{font-size:11.5px}
+/* 2026-12-29 レッスン時間の下の「（入退室の時間を含む）」 */
+.ages__r{row-gap:2px}
+.ages .dur__note{grid-column:1/-1;margin-left:-.5em;font-size:11.5px;line-height:1.5;white-space:nowrap}
 /* 2026-12-28 体験レッスン申し込みフォームへのボタン */
 .formbtn{display:inline-flex;align-items:center;justify-content:center;gap:12px;margin-top:clamp(22px,2.6vw,34px);padding:16px 34px;border-radius:999px;background:var(--rose);color:#fff;font-size:clamp(15px,1.2vw,18px);font-weight:900;letter-spacing:.06em;line-height:1.5;transition:transform .4s var(--ease)}
 .formbtn:hover{transform:translateY(-3px)}
